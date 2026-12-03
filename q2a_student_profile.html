@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Profile</title>
+  <style>
+    /* Element selectors */
+    body { font-family: Arial, sans-serif; background-color: #f0f4f8; color: #222; margin: 0; }
+    header { background-color: #1e3a8a; color: white; text-align: center; padding: 20px; }
+    footer { background-color: #1e3a8a; color: white; text-align: center; font-size: 14px; padding: 10px; margin-top: 20px; }
+    h2 { color: #1e3a8a; font-size: 22px; }
+
+    /* ID selector */
+    #main-title { font-size: 32px; margin: 0 0 10px; }
+
+    /* Class selectors + display demo */
+    .nav-link {
+      display: inline-block;          /* inline-block: width/padding work, stays in line */
+      width: 100px;
+      padding: 8px;
+      margin: 4px;
+      background-color: #3b82f6;
+      color: white;
+      text-decoration: none;
+      text-align: center;
+      border-radius: 4px;
+    }
+    .highlight { display: inline; background-color: yellow; }   /* inline */
+    .info-block { display: block; font-size: 18px; margin: 8px 0; } /* block */
+
+    /* CSS Box Model: profile card */
+    .profile-card {
+      width: 400px;
+      height: auto;
+      padding: 20px;
+      border: 3px solid #1e3a8a;
+      margin: 30px auto;
+      background-color: white;
+      text-align: center;
+    }
+    .profile-card img { border: 2px solid #1e3a8a; border-radius: 50%; }
+    .lists { text-align: left; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1 id="main-title">Student Profile</h1>
+    <nav>
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#skills">Skills</a>
+      <a class="nav-link" href="#goals">Goals</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="profile-card" id="about">
+      <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Crect width='150' height='150' fill='%2393c5fd'/%3E%3Ccircle cx='75' cy='60' r='28' fill='white'/%3E%3Cellipse cx='75' cy='130' rx='45' ry='35' fill='white'/%3E%3C/svg%3E"
+           alt="Photo of the student" width="150" height="150" title="Rahul Sharma">
+      <h2>Rahul Sharma</h2>
+      <span class="info-block">Course: <span class="highlight">B.Tech Computer Science</span></span>
+      <p>I am a second-year student who enjoys building websites and solving coding problems. I like learning new technologies and working in teams.</p>
+
+      <div class="lists">
+        <section id="skills">
+          <h2>Skills</h2>
+          <ul>
+            <li>HTML &amp; CSS</li>
+            <li>Python</li>
+            <li>Problem Solving</li>
+            <li>Teamwork</li>
+          </ul>
+        </section>
+
+        <section id="goals">
+          <h2>Career / Learning Goals</h2>
+          <ol>
+            <li>Master HTML, CSS and JavaScript</li>
+            <li>Learn a front-end framework like React</li>
+            <li>Build and publish real-world projects</li>
+            <li>Get an internship as a web developer</li>
+          </ol>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Student Profile Page</p>
+  </footer>
+</body>
+</html>

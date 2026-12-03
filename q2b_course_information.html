@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>College Course Information</title>
+  <style>
+    body { font-family: Verdana, sans-serif; background-color: #fafafa; color: #333; margin: 0; padding: 20px; }
+    h1 { color: #7c2d12; text-align: center; }
+    h2 { color: #9a3412; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #9a3412; padding: 8px; text-align: center; }
+    th { background-color: #fed7aa; }
+
+    /* ID selector: border around course information section */
+    #course-info {
+      border: 3px solid #9a3412;
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 700px;
+      background-color: white;
+    }
+
+    /* Class selectors */
+    .label { display: inline-block; width: 120px; font-weight: bold; }  /* inline-block */
+    .detail { display: block; margin: 6px 0; }                          /* block */
+    .note { display: inline; color: #b91c1c; }                          /* inline */
+  </style>
+</head>
+<body>
+  <header>
+    <h1>College Course Information</h1>
+  </header>
+
+  <main>
+    <section id="course-info">
+      <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='150'%3E%3Crect width='300' height='150' fill='%23fb923c'/%3E%3Ctext x='150' y='85' font-size='26' fill='white' text-anchor='middle' font-family='Arial'%3EB.Tech CSE%3C/text%3E%3C/svg%3E"
+           alt="Course image" width="300" height="150">
+
+      <p class="detail"><span class="label">College:</span> ABC Institute of Technology</p>
+      <p class="detail"><span class="label">Course:</span> B.Tech Computer Science</p>
+      <p class="detail"><span class="label">Duration:</span> 4 Years</p>
+      <p class="detail"><span class="label">Eligibility:</span> 10+2 with <span class="note">Physics, Chemistry and Maths</span></p>
+
+      <h2>Subjects</h2>
+      <ul>
+        <li>Programming in C</li>
+        <li>Data Structures</li>
+        <li>Database Management Systems</li>
+      </ul>
+
+      <h2>Admission Steps</h2>
+      <ol>
+        <li>Fill the online application form</li>
+        <li>Appear for the entrance exam</li>
+        <li>Attend counselling and pay the fees</li>
+      </ol>
+
+      <h2>Course Structure</h2>
+      <table>
+        <thead>
+          <tr><th>Semester</th><th>Subject</th><th>Credits</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Programming in C</td><td>4</td></tr>
+          <tr><td>2</td><td>Data Structures</td><td>4</td></tr>
+          <tr><td>3</td><td>Database Management Systems</td><td>3</td></tr>
+        </tbody>
+      </table>
+
+      <p>Visit the <a href="https://www.example.edu" target="_blank">college website</a> for more details.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p style="text-align:center;">&copy; 2026 ABC Institute of Technology</p>
+  </footer>
+</body>
+</html>
